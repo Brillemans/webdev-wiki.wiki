@@ -2,9 +2,8 @@
 
 JavaScript is een scripttaal waarmee je webpagina’s interactief kan maken. Een stukje van een scripttaal bestaat uit een aantal opdrachten die de browser uitvoert. De browser ontvangt deze opdrachten als een HTML-pagina wordt ingeladen. De scripttaal staat namelijk in de HTML-code. Dat kan op twee manieren:
 
-direct in de code via <script>-tags; of
-
-met een verwijzing naar externe code.
+- direct in de code via <script>-tags; of
+- met een verwijzing naar externe code.
 
 Behalve JavaScript zijn er andere scripttalen. Het grote voordeel aan JavaScript is echter dat het in alle browsers wordt ondersteund.
 
