@@ -1,1 +1,3 @@
-PHP
+# Wat is PHP?
+
+PHP (Hypertext Preprocessor) is een programmeertaal die bedoeld is om webpagina’s te genereren. Een webserver gebruikt PHP commandos om webpaginas te genereren voor bezoekers. PHP is een server side scripttaal wat betekent dat de [code](https://www.phpfreakz.nl/htmlcss/altcodes/) op webserver wordt uitgevoerd. [HTML](https://www.phpfreakz.nl/htmlcss/html-kleurnamen/) en [CSS](https://www.phpfreakz.nl/htmlcss/css-variabelen/) zijn client side scripttalen die eerst worden gedownload door je browser (bijv. Chrome of Internet Explorer) en nadat je de gegevens op je pc staat worden ze omgezet in iets dat je ziet. Een server side taal daarbij word al op de webserver code uitgevoerd en het resultaat hiervan kun je zien in je browser.
